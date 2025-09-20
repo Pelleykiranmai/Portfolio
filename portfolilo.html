@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        /* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2a3a4a;
+  color: #f4f7fa;
+  text-align: center;
+  padding: 40px 0 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.8rem;
+}
+
+header h3 {
+  margin: 5px 0 20px 0;
+  font-weight: 400;
+  font-size: 1.2rem;
+  color: #a0aec0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background-color: #1f2a3a;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 12px 15px;
+  color: #cbd5e0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+  color: #edf2f7;
+  border-bottom: 2px solid #38b2ac;
+  transition: color 0.3s ease;
+}
+
+.content-block {
+  background-color: #ffffff;
+  max-width: 900px;
+  margin: 30px auto;
+  border-radius: 10px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.content-block h2 {
+  color: #2a3a4a;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #38b2ac;
+  padding-bottom: 6px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.profile-image img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border: 3px solid #38b2ac;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #4a5568;
+}
+
+/* Lists styling */
+ul {
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+li strong {
+  color: #2a3a4a;
+}
+
+/* Projects sub-block */
+.project {
+  margin-bottom: 25px;
+}
+
+.project h3 {
+  margin: 0 0 6px 0;
+  color: #2a3a4a;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.project p {
+  margin: 0;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+/* Contact links */
+#contact a {
+  color: #319795;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#contact a:hover,
+#contact a:focus {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-image img {
+    width: 240px;
+    height: 240px;
+    margin: 0 auto;
+  }
+}
+
+    </style>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pelley Kiranmai Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+    <h1>Pelley Kiranmai</h1>
+    <h3>Frontend Developer</h3>
+  </header>
+
+  <section id="about" class="content-block">
+    <div class="about-container">
+      <div class="profile-image">
+        <img
+          src="https://res.cloudinary.com/dnqjkdl92/image/upload/v1758368066/IMG_20241024_084156_q6cre1.jpg"
+          alt="Profile Picture"
+        />
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          Seeking a challenging position as a Frontend Developer where I can
+          apply my technical skills and contribute to impactful projects while
+          advancing my career in software development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="content-block">
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>SR University, Warangal, Telangana</strong> 
+        – B.Tech in CSE (July 2023 - May 2026) – CGPA: 7.612
+      </li>
+
+      <li>
+        <strong>VMR Polytechnic, Warangal, Telangana</strong> 
+        – Diploma in CSE (Aug 2020 - April 2023) – CGPA: 7.0
+      </li>
+        <li>
+            <strong>Fatima Girls High School, Kazipet, Warangal</strong> 
+            – SSC (June 2019 - March 2020) – CGPA: 9.3 
+        </li>
+    </ul>
+  </section>
+
+  <section id="skills" class="content-block">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Programming Languages:</strong> Java, Python, C, C++</li>
+      <li><strong>Libraries/Frameworks:</strong> HTML, CSS, JavaScript</li>
+      <li><strong>Tools/Platforms:</strong> VS Code, GitHub</li>
+      <li><strong>Databases:</strong> SQL, Database</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="content-block">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>FAST PHRASE SEARCH FOR ENCRYPTED CLOUD STORAGE</h3>
+      <p>
+        Technologies: Java, HTML, CSS, JavaScript, UML<br />
+        Introduces a faster phrase search technique using Bloom filters and
+        n-gram filters for enhanced security, with optimized storage and low
+        false positive rates.
+      </p>
+    </div>
+    <div class="project">
+      <h3>VERSATILE CONVERSION</h3>
+      <p>
+        Technologies: Python, HTML, CSS, JavaScript, UML<br />
+        Transforms standard text into handwritten-style and converts it to
+        speech for audible playback, enhancing accessibility and
+        personalization.
+      </p>
+    </div>
+    <div class="project">
+      <h3>FLIGHT TICKET BOOKING MANAGEMENT SYSTEM</h3>
+      <p>
+        Technologies: HTML, CSS, JavaScript, UML<br />
+        Simplifies the process of booking, managing, and tracking flight
+        tickets, providing user-friendly features for customers and
+        administrators.
+      </p>
+    </div>
+  </section>
+
+  <section id="internships" class="content-block">
+    <h2>Internship</h2>
+    <ul>
+      <li>AI, ML & Datascience-based Web Applications – May 2023 to June 2023</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="content-block">
+    <h2>Contact Me</h2>
+    <ul>
+      <li>Email: kiranmaipelley09@gmail.com</li>
+      <li>Phone: 918897827511</li>
+      <li>Location: Bapujinagar, Kazipet</li>
+      <li>
+        Social Profiles:
+        <a href="https://www.linkedin.com/in/kiranmai-pelley-b9b6252b2/">LinkedIn</a>,
+        <a href="https://github.com/kiranmaipelley">GitHub</a>
+      </li>
+    </ul>
+  </section>
+</body>
+</html>
